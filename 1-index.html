@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mustafa Ahmed Khalaf · Backend developer</title>
+<meta name="description" content="Mustafa Ahmed Khalaf is a backend developer working in C#, ASP.NET Core and SQL Server. ERP systems by day, clean architecture and machine learning the rest of the time.">
+<meta name="theme-color" content="#F7F4ED">
+<meta property="og:title" content="Mustafa Ahmed Khalaf · Backend developer">
+<meta property="og:description" content="Backend developer. ASP.NET Core, EF Core, SQL Server. ERP systems, clean architecture, machine learning.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316150F'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23F7F4ED' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="mark" href="#top"><span class="mark-dot" aria-hidden="true"></span>Mustafa Khalaf</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="bar-mail" href="mailto:mstfy200430@gmail.com">Email <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Backend developer · Egypt</p>
+      <h1>
+        <span class="h1-line">Mustafa Ahmed</span>
+        <span class="h1-line h1-italic">Khalaf</span>
+      </h1>
+
+      <div class="hero-grid">
+        <div class="hero-lead">
+          <p class="lead">I build the back end of business software: the APIs, the data model and the queries behind screens that people use all day.</p>
+          <p class="sub">Most of that is an ERP system in ASP.NET Core and SQL Server, with a Vue 2 front end. I'm studying computer science, and I spend the rest of my time on clean architecture and machine learning.</p>
+          <div class="hero-links">
+            <a class="btn" href="https://github.com/mostafaa963" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://www.linkedin.com/in/mustafa-ahmed-khalaf-soliman-a9149b3a2" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-quiet btn-mail" href="mailto:mstfy200430@gmail.com">mstfy200430@gmail.com</a>
+          </div>
+        </div>
+
+        <dl class="spec">
+          <div><dt>Focus</dt><dd>Back end · .NET</dd></div>
+          <div><dt>Day job</dt><dd>ERP system</dd></div>
+          <div><dt>Stack</dt><dd>C# · ASP.NET Core · SQL Server</dd></div>
+          <div><dt>Studying</dt><dd>Computer science · ML</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">01 / Work</span>
+        <h2>Three projects, <em>opened up.</em></h2>
+        <p class="sec-note">Each one below is a real repository. I've described what is actually in the code, layer by layer.</p>
+      </div>
+
+      <article class="project">
+        <header class="p-head">
+          <span class="p-kicker">REST API · C# · 2026</span>
+          <h3>BookShop</h3>
+          <p class="p-tag">A bookstore back end: accounts, catalogue, cart, coupons and orders.</p>
+        </header>
+
+        <div class="p-body">
+          <p>A REST API for an online bookstore. Accounts register, confirm an email, sign in with a JWT access token and a refresh token, and can change or reset a password. Readers browse a catalogue with search, sorting and pagination, keep a cart and a favourites list, and check out with a coupon applied. Coupons carry their own usage tracking, and orders move through statuses.</p>
+          <p>The code is split into four projects (API, BLL, DAL and Domain), so the controllers stay thin and the business rules sit away from the HTTP layer. Data access goes through a repository and a unit of work, and queries are shaped by specification classes instead of being written inline in services. EF Core migrations carry the schema, FluentValidation checks incoming requests, and one exception middleware gives every failure the same response shape.</p>
+        </div>
+
+        <aside class="p-side">
+          <p class="p-side-label">Layers</p>
+          <ol class="layers">
+            <li><span class="l-name">BookShop.Api</span><span class="l-desc">Controllers · middleware · DI</span></li>
+            <li><span class="l-name">BLL</span><span class="l-desc">Services · DTOs · specifications</span></li>
+            <li><span class="l-name">DAL</span><span class="l-desc">EF Core · repositories · unit of work</span></li>
+            <li><span class="l-name">Domain</span><span class="l-desc">Entities</span></li>
+          </ol>
+          <a class="p-link" href="https://github.com/mostafaa963/BookShop" target="_blank" rel="noopener">Read the source <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <ul class="chips">
+          <li>C#</li><li>ASP.NET Core</li><li>EF Core</li><li>SQL Server</li><li>JWT</li><li>FluentValidation</li><li>Repository · Unit of Work · Specification</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <header class="p-head">
+          <span class="p-kicker">MVC web app · C# · 2026</span>
+          <h3>School Management System</h3>
+          <p class="p-tag">A school admin system with three roles and a one-time-code sign-in.</p>
+        </header>
+
+        <div class="p-body">
+          <p>An ASP.NET MVC application for running a school: classes, subjects, teachers, and the allocation of a teacher to a class and subject. Admin, teacher and student each get their own area with their own screens. Sign-in runs through ASP.NET Identity with a one-time code step, and registration sends a confirmation email before the account is given its role.</p>
+          <p>The app is organised into areas rather than one flat controller folder, so each role's controllers and views stay apart. Identity supplies the user store, roles, OTP and password reset; everything else goes through a unit of work over EF Core, with a view model per screen instead of handing entities to views. Request limiting sits in middleware, and the schema is carried by EF Core migrations.</p>
+        </div>
+
+        <aside class="p-side">
+          <p class="p-side-label">Areas</p>
+          <ol class="layers">
+            <li><span class="l-name">Areas/Admin</span><span class="l-desc">Classes · subjects · teachers · allocations</span></li>
+            <li><span class="l-name">Areas/Identity</span><span class="l-desc">Sign-in · OTP · password reset</span></li>
+            <li><span class="l-name">Areas/Student</span><span class="l-desc">Student home</span></li>
+            <li><span class="l-name">DataAccess</span><span class="l-desc">EF Core · unit of work · migrations</span></li>
+          </ol>
+          <a class="p-link" href="https://github.com/mostafaa963/School_Management_System" target="_blank" rel="noopener">Read the source <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <ul class="chips">
+          <li>C#</li><li>ASP.NET MVC</li><li>ASP.NET Identity</li><li>EF Core</li><li>SQL Server</li><li>Razor</li><li>Bootstrap</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <header class="p-head">
+          <span class="p-kicker">Clean architecture · C# · 2026</span>
+          <h3>RepoTODOs</h3>
+          <p class="p-tag">A todo API written as a deliberate exercise in clean architecture and CQRS.</p>
+        </header>
+
+        <div class="p-body">
+          <p>A small todo API, started to practise a structure I want to be able to reach for without thinking. The goal was to keep the domain free of framework code and to make every read and write an explicit request object. The controllers do almost nothing: they turn HTTP into a MediatR send and hand back the result.</p>
+          <p>Four projects: API, Application, Domain and Infrastructure. Commands and queries live in separate folders, each with its own handler, and their DTOs sit beside them. A validation behaviour runs FluentValidation inside the MediatR pipeline, so a request that fails its rules never reaches a handler. Persistence is EF Core over SQL Server behind a unit of work, and a global exception handler returns Problem Details for anything that throws.</p>
+        </div>
+
+        <aside class="p-side">
+          <p class="p-side-label">Layers</p>
+          <ol class="layers">
+            <li><span class="l-name">API</span><span class="l-desc">Controllers · exception handler</span></li>
+            <li><span class="l-name">Application</span><span class="l-desc">Commands · queries · validation behaviour</span></li>
+            <li><span class="l-name">Domain</span><span class="l-desc">Entities</span></li>
+            <li><span class="l-name">Infrastructure</span><span class="l-desc">EF Core · repositories · unit of work</span></li>
+          </ol>
+          <a class="p-link" href="https://github.com/mostafaa963/RepoTODOs" target="_blank" rel="noopener">Read the source <span aria-hidden="true">↗</span></a>
+        </aside>
+
+        <ul class="chips">
+          <li>C#</li><li>MediatR</li><li>CQRS</li><li>FluentValidation</li><li>EF Core</li><li>SQL Server</li><li>Problem Details</li>
+        </ul>
+      </article>
+
+      <div class="more">
+        <p class="more-label">Also on GitHub</p>
+        <ul class="more-list">
+          <li><a href="https://github.com/mostafaa963/Cinema-Management-System" target="_blank" rel="noopener"><strong>Cinema Management System</strong><span>ASP.NET MVC cinema site: admin CRUD for films, actors, cinemas and categories, plus a customer cart, favourites and promotions.</span></a></li>
+          <li><a href="https://github.com/mostafaa963/DoctorManagementSystem" target="_blank" rel="noopener"><strong>Doctor Management System</strong><span>Appointment booking on ASP.NET MVC: choose a doctor and a slot, then manage the reservation.</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" class="section section-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">02 / Stack</span>
+        <h2>The tools I reach for.</h2>
+        <p class="sec-note">What I use at work and in the projects above, grouped by where it sits.</p>
+      </div>
+
+      <div class="stack">
+        <div class="stack-col">
+          <p class="stack-label">Languages</p>
+          <ul><li>C#</li><li>SQL</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>Python</li></ul>
+        </div>
+        <div class="stack-col">
+          <p class="stack-label">Back end</p>
+          <ul><li>ASP.NET Core</li><li>Web API</li><li>ASP.NET MVC</li><li>Entity Framework Core</li><li>LINQ</li><li>MediatR / CQRS</li><li>FluentValidation</li><li>JWT &amp; refresh tokens</li><li>ASP.NET Identity</li></ul>
+        </div>
+        <div class="stack-col">
+          <p class="stack-label">Data</p>
+          <ul><li>SQL Server</li><li>EF Core migrations</li><li>Repository &amp; unit of work</li><li>Specification pattern</li><li>Query tuning</li></ul>
+        </div>
+        <div class="stack-col">
+          <p class="stack-label">Front end</p>
+          <ul><li>Vue 2</li><li>Razor views</li><li>Bootstrap</li><li>Fetch &amp; JSON APIs</li></ul>
+        </div>
+        <div class="stack-col">
+          <p class="stack-label">Practices</p>
+          <ul><li>Layered &amp; clean architecture</li><li>OOP</li><li>REST API design</li><li>Swagger / OpenAPI</li><li>Git &amp; GitHub</li></ul>
+        </div>
+        <div class="stack-col">
+          <p class="stack-label">Learning</p>
+          <ul><li>Machine learning (Python, scikit-learn)</li><li>Clean architecture</li><li>Building AI agents</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-num">03 / Experience &amp; education</span>
+        <h2>Where I've been building.</h2>
+      </div>
+
+      <div class="cv">
+        <div class="cv-item">
+          <p class="cv-when">Now</p>
+          <div class="cv-body">
+            <h3>Backend developer <span class="cv-sep">·</span> <span class="cv-org">ERP system</span></h3>
+            <ul>
+              <li>Build and maintain ASP.NET Core APIs for an ERP that a business runs its daily operations on.</li>
+              <li>Work on the SQL Server side: queries, EF Core mappings and the data model behind the screens.</li>
+              <li>Make front-end changes in Vue 2 when a screen needs them, so a feature can be carried from database to page.</li>
+              <li>Most of the effort goes into data-heavy screens: customer and item lookups that can return tens of thousands of rows, where filtering, pagination and payload size decide whether a page is usable.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-item">
+          <p class="cv-when">In progress</p>
+          <div class="cv-body">
+            <h3>Computer science <span class="cv-sep">·</span> <span class="cv-org">undergraduate</span></h3>
+            <ul>
+              <li>Studying computer science, with AI and machine learning coursework alongside the core material: Python, scikit-learn, and a team capstone project in progress.</li>
+              <li>Learning the .NET side mostly outside the classroom: ASP.NET Core, clean architecture and SQL, from documentation and long-form course material.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-main">
+          <span class="sec-num sec-num-inv">04 / Contact</span>
+          <h2>Say hello.</h2>
+          <p class="contact-lead">Email is the fastest way to reach me. I read everything that arrives, and I answer.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:mstfy200430@gmail.com" class="big-link">mstfy200430@gmail.com <span aria-hidden="true">&#8599;</span></a>
+          <a href="https://github.com/mostafaa963" target="_blank" rel="noopener" class="small-link">github.com/mostafaa963 <span aria-hidden="true">&#8599;</span></a>
+          <a href="https://www.linkedin.com/in/mustafa-ahmed-khalaf-soliman-a9149b3a2" target="_blank" rel="noopener" class="small-link">linkedin.com/in/mustafa-ahmed-khalaf-soliman <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap foot">
+      <p>&copy; 2026 Mustafa Ahmed Khalaf</p>
+      <p>Hand-written HTML and CSS. No template.</p>
+    </div>
+  </section>
+
+</main>
+
+<script src="assets/main.js" defer></script>
+</body>
+</html>
